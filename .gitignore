@@ -1,0 +1,9 @@
+# 검증용 파일은 수강생 배포에서 제외합니다
+Lab-Results.md
+_backup/
+_validation/
+
+# 시스템 파일
+desktop.ini
+Thumbs.db
+.DS_Store
