@@ -15,5 +15,6 @@ plugins:
   - jekyll-sitemap
   - jemoji
   - jekyll-relative-links
-relative_links: true
+relative_links:
+  enabled: true
 markdown: GFM
