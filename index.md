@@ -6,30 +6,29 @@ layout: home
 
 ## <a id="overview"></a>개요
 
-Microsoft 365 Copilot으로 **Contoso 전자 '고객 혁신 서밋'** 준비 업무를 처음부터 끝까지 직접 해 보는 하루 실습 가이드입니다. Lab 번호는 과정 모듈 번호와 같습니다(Lab 1 = 모듈 01 … Lab 8 = 모듈 08). 과정은 모듈 발표를 듣고 같은 번호의 Lab을 바로 실습하는 방식으로 번갈아 진행합니다.
+Microsoft 365 Copilot으로 **Contoso 전자 '고객 혁신 서밋'**을 준비하는 실습입니다. 모듈 발표 후 같은 번호의 Lab을 진행하고, 앞 실습의 결과물을 다음 실습에서 이어 씁니다.
 
-> **참고:** 시작하기 전에 [시작 전 공통 준비](setup.md)를 먼저 진행합니다.
+> **참고:** 시작하기 전에 [공통 준비](setup.md)를 완료하세요.
 
 ## 이 가이드 사용법
 
-- 각 실습은 **작업 → 단계** 순서로 되어 있습니다. 단계마다 한 가지 동작만 합니다.
-- 가이드에는 다음 표시가 나옵니다.
-
-| 표시 | 뜻 |
-|---|---|
-| 💡 **왜 하나요?** | 이 작업을 하는 이유와, 업무에서 어떻게 쓰이는지 |
-| 📌 **포인트** | 놓치기 쉬운 요령이나 이 단계를 하는 이유 |
-| **참고** | 화면이 다르게 나올 때 대처하는 방법 |
-| ✅ **결과 확인** | 이렇게 보이면 성공입니다. 다음 단계로 넘어갑니다. |
-
-- 회색 상자 안의 프롬프트와 데이터는 상자 오른쪽 위 복사 단추로 복사해 그대로 붙여 넣습니다.
-- Copilot은 같은 프롬프트에도 매번 조금씩 다르게 답합니다. 내용이 **결과 확인**과 비슷하면 정상입니다.
-- 빨리 끝냈다면 각 실습 끝의 **확장 과제**를 진행합니다.
-- 실습은 순서대로 진행합니다. 앞 실습에서 만든 파일을 뒤 실습에서 다시 씁니다. 앞 실습의 결과물이 없으면 각 Lab의 '시작 전에 필요한 것'에 있는 완성본(백업)을 내려받아 씁니다.
+각 Lab은 **작업 → 단계** 순서입니다. 프롬프트는 코드 상자에서 복사하고, **결과 확인**을 보며 진행하세요. 앞 Lab의 결과물이 없으면 해당 Lab의 **시작 전에 필요한 것**에서 백업 파일을 받으면 됩니다.
 
 ## 오늘의 시나리오
 
-여러분은 전자산업 트렌드를 주제로 한 1일 고객 서밋을 준비하는 TF입니다. 앞 실습에서 만든 결과물이 다음 실습의 입력이 됩니다. 특히 **Lab 4에서 만드는 '서밋 기획 브리핑' Word 파일**은 Lab 4 Part B부터 Lab 8까지 계속 씁니다.
+여러분은 Contoso 전자의 **고객 혁신 서밋** 준비 TF입니다. Lab 4에서 만든 **서밋 기획 브리핑**을 Lab 5~8에서 이어서 활용합니다.
+
+## 실습 목록
+
+{% assign labs = site.pages | where_exp: "page", "page.lab.title" | sort: "url" %}
+{% for activity in labs %}
+[{{ activity.lab.title }}]({{ activity.url | relative_url }})<br>
+{{ activity.lab.description }}<br>
+<span class="meta-grey">모듈 {{ activity.lab.module }} · {{ activity.lab.module_title }} · {{ activity.lab.type }}</span>
+
+---
+
+{% endfor %}
 
 ## 실습 순서
 
@@ -73,15 +72,3 @@ Microsoft 365 Copilot으로 **Contoso 전자 '고객 혁신 서밋'** 준비 업
 | '서밋 준비 점검' 회의 | Lab 7 작업 2 | Lab 7 작업 3, Lab 8 | [Lab 7 작업 2](Instructions/Lab07.md#작업-2-outlook에서-회의-예약하기)의 프롬프트로 다시 만듭니다 |
 
 > **참고:** 완성본(백업)은 앞 Lab의 결과물이 없을 때만 씁니다. 내려받은 파일을 OneDrive **내 파일**에 올리고, 같은 이름의 파일이 이미 있다는 창이 나오면 **바꾸기**를 클릭합니다. 완성본에는 '실습용 가상 데이터' 표시가 들어 있습니다. 전체 목록은 [files 폴더](https://github.com/hahaysh/AB-730-lab-kr/tree/main/files)에서 볼 수 있습니다.
-
-## 실습 목록
-
-{% assign labs = site.pages | where_exp: "page", "page.lab.title" | sort: "url" %}
-{% for activity in labs %}
-[{{ activity.lab.title }}]({{ activity.url | relative_url }})<br>
-{{ activity.lab.description }}<br>
-<span class="meta-grey">모듈 {{ activity.lab.module }} · {{ activity.lab.module_title }} · {{ activity.lab.type }}</span>
-
----
-
-{% endfor %}
