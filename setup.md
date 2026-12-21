@@ -83,7 +83,7 @@ https://copilot.cloud.microsoft
 | Prompt Lab | **프롬프트 랩**(Prompt Lab) | Lab 3 작업 4 |
 | 내 프롬프트 / Microsoft 프롬프트 | 프롬프트 랩 왼쪽 메뉴의 **저장됨** / **주제** | Lab 3 단계 4-3, 4-4 |
 | 더 깊이 생각 | **깊이 생각하기**(Think deeper) | Lab 2 작업 3 |
-| 채팅 전용 | **채팅만(Chat only)**. Word·PowerPoint에서는 **채팅만(Chat only)**으로만 보일 수 있습니다. | Lab 5 작업 1, Lab 6 작업 2 |
+| 채팅 전용 | **채팅만**(Chat only). Word·PowerPoint에서는 **채팅만**(Chat only)으로만 보일 수 있습니다. | Lab 5 작업 1, Lab 6 작업 2 |
 | Analyst | **분석가**(Analyst) | Lab 6 작업 6 |
 | Researcher | **리서치 도구**(Researcher) | Lab 5 확장 1 |
 | Notebooks | **전자 필기장**(Notebooks). 계정에 따라 **작업 영역**으로 보입니다. | Lab 7 작업 5 |
