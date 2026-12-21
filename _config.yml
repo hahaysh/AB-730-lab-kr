@@ -1,0 +1,19 @@
+remote_theme: MicrosoftLearning/Jekyll-Theme
+url: https://hahaysh.github.io
+baseurl: /AB-730-lab-kr
+repository: hahaysh/AB-730-lab-kr
+title: 생성형 AI로 비즈니스 워크플로 혁신하기 – 1일 실습
+header_pages:
+  - index.html
+exclude:
+  - README.md
+  - Lab-Results.md
+  - _validation/
+  - _backup/
+  - .github/
+plugins:
+  - jekyll-sitemap
+  - jemoji
+  - jekyll-relative-links
+relative_links: true
+markdown: GFM
