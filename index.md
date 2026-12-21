@@ -45,7 +45,7 @@ Microsoft 365 Copilot으로 Contoso 전자 '고객 혁신 서밋'을 준비하�
 | 11 | 모듈 5 발표 | Microsoft Copilot으로 비즈니스 콘텐츠 초안 작성 및 다듬기 |
 | 12 | 실습 | [Lab 5. Word·PowerPoint·Outlook으로 콘텐츠 완성하기](Instructions/Lab05.md) |
 | 13 | 모듈 6 발표 | Microsoft Copilot을 사용한 데이터 분석 및 시각화 |
-| 14 | 실습 | [Lab 6. Excel Copilot과 분석가로 데이터 분석하기](Instructions/Lab06.md) |
+| 14 | 실습 | [Lab 6. Excel Copilot과 분석가(Analyst)로 데이터 분석하기](Instructions/Lab06.md) |
 | 15 | 모듈 7 발표 | Microsoft Copilot을 사용한 회의 및 공동 작업 관리 |
 | 16 | 실습 | [Lab 7. 회의 준비부터 후속 조치, Pages·전자 필기장 협업](Instructions/Lab07.md) |
 | 17 | 모듈 8 발표 | Copilot Cowork로 더 많은 작업 완료 |
