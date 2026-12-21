@@ -142,7 +142,7 @@ lab:
 
 ## 작업 4. 일에 맞는 Copilot 모드 고르기
 
-> 💡 **왜 하나요?** Copilot은 하나의 앱에서 Chat, Cowork, Code, Autopilot 네 가지 방식으로 일합니다. 일의 성격에 맞는 모드를 고르면 원하는 결과를 더 빨리 얻습니다. Cowork는 오후 Lab 8에서 직접 써 봅니다.
+> 💡 **왜 하나요?** Copilot은 하나의 앱에서 Chat, Cowork, Code, Autopilot 네 가지 방식으로 일합니다. 일의 성격에 맞는 모드를 고르면 원하는 결과를 더 빨리 얻습니다. Cowork는 Lab 8에서 다룹니다.
 
 **단계 4-1.** 같은 채팅에 아래 프롬프트 전체를 복사해 붙여 넣고 Enter 키를 누릅니다.
 
