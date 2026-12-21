@@ -36,7 +36,7 @@ Microsoft 365 Copilot으로 **Contoso 전자 '고객 혁신 서밋'** 준비 업
 | 7 | [Lab 5. Word·PowerPoint·Outlook으로 콘텐츠 완성하기](Lab05.md) |
 | 8 | [Lab 6. Excel Copilot과 Analyst로 데이터 분석하기](Lab06.md) |
 | 9 | [Lab 7. 회의 준비부터 후속 조치, Pages·Notebooks 협업](Lab07.md) |
-| 10 | [Lab 8. Copilot Cowork에 첫 작업 맡기기](Lab08.md) |
+| 10 | [Lab 8. Copilot Cowork에 일 맡기기](Lab08.md) (실습 + 강사 시연) |
 | 11 | 마무리: 오늘의 결과물 정리, 내 업무 적용, Q&A |
 
 ## 오늘 만드는 파일과 다시 쓰는 곳
@@ -82,7 +82,7 @@ https://copilot.cloud.microsoft
 
 | 상황 | 이렇게 합니다 |
 |---|---|
-| 새 채팅 시작 | 왼쪽 메뉴에서 **새로 만들기**를 클릭합니다. 입력란 아래에서 **채팅**이 선택되어 있는지 봅니다. **Cowork**는 Lab 8에서만 씁니다. |
+| 새 채팅 시작 | 왼쪽 메뉴에서 **새로 만들기**를 클릭합니다. 입력란 아래에서 **채팅**이 선택되어 있는지 봅니다. 실습 계정에서는 **Cowork**를 클릭하지 않습니다. Cowork는 Lab 8에서 강사 시연으로 봅니다. |
 | 입력한 글자가 사라질 때 | **새로 만들기**를 누른 직후에는 화면이 바뀌면서 입력이 지워질 수 있습니다. 인사말이 다 나타난 뒤 입력란을 클릭하고 입력합니다. |
 | 여러 줄 프롬프트 | 프롬프트 전체를 복사해 한 번에 붙여 넣습니다. 직접 입력할 때는 Shift+Enter로 줄을 바꿉니다. Enter만 누르면 바로 보내집니다. |
 | 후속 질문 | 같은 채팅에서 이어서 입력해야 Copilot이 앞 답변을 기억합니다. 다른 화면에 다녀왔다면 왼쪽 **최근 항목**에서 그 채팅을 다시 클릭해 연 뒤 입력합니다. |
@@ -97,4 +97,4 @@ https://copilot.cloud.microsoft
 5. [Lab 5. Word·PowerPoint·Outlook으로 콘텐츠 완성하기](Lab05.md)
 6. [Lab 6. Excel Copilot과 Analyst로 데이터 분석하기](Lab06.md)
 7. [Lab 7. 회의 준비부터 후속 조치, Pages·Notebooks 협업](Lab07.md)
-8. [Lab 8. Copilot Cowork에 첫 작업 맡기기](Lab08.md)
+8. [Lab 8. Copilot Cowork에 일 맡기기](Lab08.md)
